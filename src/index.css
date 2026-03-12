@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+@theme {
+  --color-nude-bg: #F7F4F1;
+  --color-nude-secondary: #EFEAE6;
+  --color-accent-green: #4CAF7D;
+  --color-accent-green-light: #A8D5BA;
+  --color-accent-green-tint: #E6F4EA;
+  --color-text-primary: #2B2B2B;
+  --color-text-secondary: #6B7280;
+  --color-risk-safe: #6BCB8B;
+  --color-risk-medium: #F2C94C;
+  --color-risk-high: #EB5757;
+}
+
+@layer base {
+  body {
+    @apply bg-nude-bg text-text-primary font-sans antialiased;
+  }
+}
+
+.card-shadow {
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+.glass-morphism {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
